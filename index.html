@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fhernanda Cabrera — Colección Casa Ajena</title>
+<meta name="claude:search" content="Web editorial de la marca de moda independiente Fhernanda Cabrera con el catálogo de la colección Casa Ajena: seis prendas con fotos reales, precios, colores, tallas, tabla de medidas y ficha técnica. Diseñada con su brandbook: logo manuscrito, vino, crema y negro con acentos rojo, verde y azul, marcos de óvalo doble y aire tropical. Los pedidos se hacen por Instagram, con enlaces a TikTok y Facebook.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#7A1A41">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* Brandbook: vino #7A1A41 · crema #FBF8EB · negro #202020 · rojo #D6172E · verde #8FC145 · azul #3592AE */
+:root{color-scheme:light;--wine:#7A1A41;--cream:#FBF8EB;--ink:#202020;--red:#D6172E;--green:#8FC145;--blue:#3592AE;--line:#e6dfcc;--mute:#6f6a60;--soft:#f3eedd}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--cream);color:var(--ink);font:300 16px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+h1,h2,h3{font-family:"Familjen Grotesk",system-ui,sans-serif;font-weight:500;line-height:1.02;letter-spacing:-.02em;margin:0}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+.small{font-size:13px;color:var(--mute)}
+.logo{display:block;background:currentColor;-webkit-mask:url(logo.png) center/contain no-repeat;mask:url(logo.png) center/contain no-repeat;aspect-ratio:700/505}
+.mart{display:block;background:currentColor;-webkit-mask:url(martini.png) center/contain no-repeat;mask:url(martini.png) center/contain no-repeat;aspect-ratio:338/581}
+.ov{border-radius:50%/42%;overflow:hidden}
+.ph{width:100%;height:100%;object-fit:cover;background:var(--soft)}
+.out{font-family:"Familjen Grotesk",sans-serif;font-weight:500;-webkit-text-fill-color:transparent;-webkit-text-stroke:1.2px currentColor;letter-spacing:-.02em;line-height:.9}
+.view{display:none}.view.on{display:block;animation:fade .7s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.ship{background:var(--green);color:var(--ink);text-align:center;font-size:13px;font-weight:400;padding:9px 16px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--cream) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:72px}
+.nav .logo{width:92px;color:var(--wine)}
+.links{display:flex;gap:28px;font-size:14px;font-weight:400}.links.r{justify-content:flex-end}
+.links a{position:relative;padding:4px 0}.links a::after{content:"";position:absolute;left:0;bottom:0;height:1.5px;width:0;background:var(--wine);transition:width .4s}.links a:hover::after,.links a.act::after{width:100%}
+.burger{display:none;justify-self:end;background:var(--wine);color:var(--cream);border:0;border-radius:40px;font:inherit;font-size:14px;padding:10px 20px;min-height:44px;cursor:pointer}
+.menu{position:fixed;inset:0;z-index:30;background:var(--wine);color:var(--cream);display:flex;flex-direction:column;justify-content:center;padding:32px;gap:4px;transform:translateY(-100%);transition:transform .6s cubic-bezier(.7,0,.2,1)}
+.menu.open{transform:none}.menu a{font-family:"Familjen Grotesk",sans-serif;font-size:44px;font-weight:500}
+.menu button{position:absolute;top:16px;right:20px;background:none;border:1px solid var(--cream);border-radius:40px;color:var(--cream);font:inherit;padding:10px 20px;cursor:pointer}
+.menu .logo{width:120px;position:absolute;top:18px;left:28px}
+@media(max-width:860px){.links{display:none}.burger{display:block}.nav{grid-template-columns:auto 1fr}}
+</style>
+<div class="ship">Envío gratis en compras mayores a S/ 200<span> · Tote bag de regalo desde S/ 100</span></div>
+<header><div class="wrap nav">
+  <nav class="links"><a href="#colecciones">Colecciones</a><a href="#lookbook">Lookbook</a><a href="#prendas">Prendas</a></nav>
+  <a href="#home" aria-label="Fhernanda Cabrera, inicio"><span class="logo"></span></a>
+  <nav class="links r"><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav>
+  <button class="burger" id="bOpen">Menú</button>
+</div></header>
+<div class="menu" id="menu"><span class="logo"></span><button id="bClose">Cerrar</button>
+  <a href="#home">Inicio</a><a href="#colecciones">Colecciones</a><a href="#lookbook">Lookbook</a><a href="#prendas">Prendas</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a>
+</div>
+
+<main>
+<!-- HOME -->
+<style>
+.hero{background:var(--wine);color:var(--cream);min-height:calc(100svh - 110px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);align-items:center;gap:clamp(20px,4vw,64px);padding:clamp(28px,5vw,64px) clamp(16px,4vw,48px);overflow:hidden}
+.hero .logo{width:min(100%,520px);color:var(--cream)}
+.hero p{max-width:36ch;margin:24px 0 0;font-size:17px;opacity:.9}
+.cover{position:relative;margin:0;padding:0 0 6% 6%}
+.cover::before{content:"";position:absolute;left:0;bottom:0;width:34%;aspect-ratio:.82;border-radius:50%/42%;background:var(--red)}
+.cover::after{content:"";position:absolute;right:-3%;top:-7%;width:16%;aspect-ratio:.82;border-radius:50%/42%;background:var(--green)}
+.cover img{position:relative;z-index:1;width:100%;height:auto;border-radius:28px}
+.cover figcaption{position:absolute;z-index:2;right:16px;bottom:calc(6% + 14px);background:var(--cream);color:var(--wine);border-radius:40px;padding:6px 14px;font-size:13px}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:28px;border:1.5px solid currentColor;border-radius:40px;padding:12px 26px;font-size:14px;font-weight:400;min-height:48px;transition:background .4s,color .4s}
+.hero .btn:hover{background:var(--cream);color:var(--wine)}
+.btn.d:hover{background:var(--wine);color:var(--cream);border-color:var(--wine)}
+@media(max-width:600px){.ship span{display:none}.hero .logo{width:min(80%,320px)}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}.hero .logo{margin:0 auto}}
+.strip{display:flex;overflow:hidden;padding:clamp(48px,8vw,96px) 0;justify-content:center}
+.strip i{flex:0 0 clamp(70px,9vw,120px);aspect-ratio:.82;border-radius:50%/42%;background:var(--c);display:grid;justify-items:center;padding-top:12%}
+.strip i::before{content:"";width:58%;aspect-ratio:.82;border-radius:50%/42%;background:var(--d)}
+.intro{text-align:center;padding-bottom:clamp(64px,10vw,120px)}
+.intro h2{font-size:clamp(32px,5vw,60px);max-width:17ch;margin:12px auto 0}
+.intro h2 em{font-style:normal;color:var(--wine)}
+.ed{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,2vw,24px);padding-bottom:clamp(72px,10vw,140px);align-items:center}
+.ed .a{grid-column:1/7;aspect-ratio:.82}
+.ed .t{grid-column:8/13}
+.ed h3{font-size:clamp(30px,4vw,48px);margin:8px 0 14px}
+@media(max-width:700px){.ed .a,.ed .t{grid-column:1/-1}}
+</style>
+<section class="view" id="v-home">
+  <div class="hero">
+    <div>
+      <p class="small" style="color:var(--cream);opacity:.75;margin:0 0 18px">Nueva colección · Casa Ajena</p>
+      <span class="logo" role="img" aria-label="Fhernanda Cabrera"></span>
+      <p>Moda independiente con alma tropical: estampados con carácter, algodones frescos y una firma propia.</p>
+      <a class="btn" href="#coleccion-casa-ajena">Ver la colección</a>
+    </div>
+    <figure class="cover"><img src="img/hero-savage.jpg" alt="Vestido Savage en animal print aqua, modelo recostada sobre una alfombra" width="1400" height="788"><figcaption>Savage · Animal print Aqua</figcaption></figure>
+  </div>
+  <div class="strip" aria-hidden="true">
+    <i style="--c:var(--red);--d:var(--wine)"></i><i style="--c:var(--blue);--d:var(--cream)"></i><i style="--c:var(--green);--d:var(--red)"></i><i style="--c:var(--ink);--d:var(--green)"></i><i style="--c:var(--cream);--d:var(--wine);box-shadow:inset 0 0 0 1px var(--ink)"></i><i style="--c:var(--red);--d:var(--blue)"></i>
+  </div>
+  <div class="wrap intro rv">
+    <p class="small">Fhernanda Cabrera · Lima</p>
+    <h2>Prendas con <em>firma propia</em>, pensadas para quien se viste con intención.</h2>
+  </div>
+  <div class="wrap ed">
+    <div class="a ov rv"><img class="ph" src="img/romance-perla-1.jpg" alt="Blusa The Romance en tono perla" loading="lazy" style="object-position:50% 30%"></div>
+    <div class="t rv"><p class="small">Colección Casa Ajena · 6 prendas</p><h3>Estampados que se mueven, algodones que respiran</h3><p>Flecos, lentejuelas, encaje y botones: detalles pensados para el calor y para dejarse ver.</p><a class="btn d" href="#lookbook">Ver lookbook</a></div>
+  </div>
+<style>
+.perk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:clamp(12px,2vw,20px);align-items:stretch;padding-bottom:clamp(72px,10vw,120px)}
+.perk img{width:100%;height:100%;object-fit:cover;border-radius:24px;aspect-ratio:3/4}
+.perk .tx{background:var(--blue);color:var(--cream);border-radius:24px;padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;justify-content:center}
+.perk h3{font-size:clamp(30px,3.6vw,46px);margin:10px 0 14px}
+.perk .small{color:inherit;opacity:.85}
+.perk .g{display:inline-block;background:var(--green);color:var(--ink);border-radius:40px;padding:6px 16px;font-size:14px;margin-top:10px;width:fit-content}
+@media(max-width:760px){.perk{grid-template-columns:1fr 1fr}.perk .tx{grid-column:1/-1}}
+</style>
+<div class="wrap perk rv">
+  <img src="img/tote-1.jpg" alt="Tote bag de tocuyo Fhernanda Cabrera" loading="lazy"><img src="img/tote-2.jpg" alt="Tote bag de tocuyo con el logo de la marca" loading="lazy">
+  <div class="tx"><p class="small">Regalo de la casa</p><h3>Tu tote bag de tocuyo</h3><p>Por compras mayores a S/ 100 llévate nuestra tote bag de tocuyo con la firma de la marca.</p><span class="g">Y envío gratis por compras mayores a S/ 200</span></div>
+</div>
+</section>
+
+<!-- COLECCIONES -->
+<style>
+.ptitle{padding:clamp(48px,8vw,110px) 0 clamp(28px,5vw,56px)}
+.ptitle h1{font-size:clamp(48px,9vw,128px)}
+.ptitle .out{display:block;font-size:clamp(48px,9vw,128px);color:var(--wine)}
+.clist{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding-bottom:100px}
+.cc{display:block;text-align:center}
+.cc .fr{aspect-ratio:.82;border-radius:50%/42%;background:var(--c);display:grid;justify-items:center;padding-top:11%;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.cc .fr .ov{width:66%;aspect-ratio:.82}
+.cc:hover .fr{transform:translateY(-8px) rotate(-1.5deg)}
+.cc h2{font-size:clamp(34px,4vw,52px);margin-top:18px}
+.cinfo h2{font-size:clamp(34px,4.4vw,58px);color:var(--wine);margin-bottom:16px}
+.cinfo ul{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.cinfo li a{display:inline-block;border:1.5px solid var(--ink);border-radius:40px;padding:8px 16px;font-size:14px}
+.cinfo li a:hover{background:var(--ink);color:var(--cream)}
+@media(max-width:760px){.clist{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-colecciones"><div class="wrap">
+  <div class="ptitle"><p class="small">Archivo de temporadas</p><span class="out">Colecciones</span></div>
+  <div class="clist">
+    <a class="cc rv" href="#coleccion-casa-ajena"><div class="fr" style="--c:var(--blue)"><div class="ov"><img class="ph" src="img/savage-esm-1.jpg" alt="Vestido Savage frente a una pared roja" loading="lazy" style="object-position:50% 35%"></div></div><h2>Casa Ajena</h2><p class="small">Colección actual · 6 prendas</p></a>
+    <div class="cinfo rv"><p class="small">01 · Colección actual</p><h2>Sentirse en casa, aunque la casa sea ajena.</h2><p>Azulejos junto a la piscina, alfombras tejidas, paredes de color y el calor de una tarde que no quiere terminar. Seis prendas para vestir el verano con carácter.</p>
+      <ul id="cpills"></ul>
+      <a class="btn d" href="#coleccion-casa-ajena">Entrar a la colección</a></div>
+  </div>
+</div></section>
+
+<!-- COLECCION DETALLE -->
+<style>
+.chero{background:var(--blue);color:var(--cream);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(32px,6vw,80px) clamp(16px,4vw,48px);overflow:hidden}
+.chero h1{font-size:clamp(56px,10vw,140px)}
+.chero p{max-width:38ch;font-size:17px}
+.chero .fr{justify-self:center;width:min(100%,430px);aspect-ratio:.82;border-radius:50%/42%;background:var(--wine);display:grid;justify-items:center;padding-top:11%}
+.chero .fr .ov{width:66%;aspect-ratio:.82}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,80px);padding:clamp(56px,9vw,120px) 0 clamp(40px,6vw,72px)}
+.story h2{font-size:clamp(30px,4vw,48px);color:var(--wine)}
+.story p{font-size:17px;margin:0 0 14px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.facts span{background:var(--c);color:var(--cream);border-radius:40px;padding:8px 16px;font-size:14px}
+.secth{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.secth h2{font-size:clamp(34px,5vw,60px)}
+@media(max-width:700px){.story,.chero{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-coleccion">
+  <div class="chero">
+    <div><p class="small" style="color:var(--cream);opacity:.85">Colección · Fhernanda Cabrera</p><h1>Casa Ajena</h1><p>Seis prendas que se sienten como una tarde de verano en una casa que no es tuya, pero que te recibe como si lo fuera.</p></div>
+    <div class="fr"><div class="ov"><img class="ph" src="img/savage-aqua-1.jpg" alt="Vestido Savage junto a la piscina" style="object-position:50% 30%"></div></div>
+  </div>
+  <div class="wrap">
+    <div class="story"><h2>La historia</h2><div>
+      <p>Casa Ajena nace de esa sensación de llegar a un lugar desconocido y apropiarte de él: el borde azul de la piscina, las alfombras tejidas, una pared roja encendida por el sol.</p>
+      <p>Por eso la colección mezcla estampados con carácter, como el animal print de Savage o las lentejuelas de Marea Alta, con básicos de algodón pima que respiran. Los detalles se descubren de cerca: flecos satinados, botones en los hombros, bordes de encaje.</p>
+      <div class="facts"><span style="--c:var(--wine)">6 prendas</span><span style="--c:var(--red)">Desde S/ 69,90</span><span style="--c:var(--blue)">Tallas XS a L</span><span style="--c:var(--ink)">Pedidos por Instagram</span><span style="--c:var(--green);color:var(--ink)">Envío gratis desde S/ 200</span><span style="--c:var(--blue)">Tote bag de regalo desde S/ 100</span></div>
+    </div></div>
+    <div class="secth"><h2>Prendas de la colección</h2><a class="btn d" href="#prendas" style="margin:0">Ver catálogo completo</a></div>
+    <div class="grid" id="cgrid"></div>
+  </div>
+</section>
+
+<!-- LOOKBOOK -->
+<style>
+.lbq{display:flex;align-items:center;justify-content:center;gap:clamp(16px,4vw,48px);margin:0 0 clamp(40px,6vw,72px);color:var(--wine)}
+.lbq .mart{width:clamp(60px,8vw,100px);flex:none}
+.lbq p{font-family:"Familjen Grotesk",sans-serif;font-size:clamp(26px,4vw,52px);line-height:1.1;max-width:16ch;margin:0;color:var(--ink)}
+.lbm{columns:3 240px;column-gap:clamp(10px,1.6vw,20px)}
+.lbm figure{margin:0 0 clamp(10px,1.6vw,20px);break-inside:avoid}
+.lbm img{width:100%;height:auto;border-radius:20px;background:var(--soft)}
+.lbm{padding-bottom:clamp(10px,1.6vw,20px)}
+.lbw{display:grid;grid-template-columns:minmax(0,.316fr) minmax(0,1fr);gap:clamp(10px,1.6vw,20px);align-items:start;padding-bottom:90px}
+.lbw img{width:100%;height:auto;border-radius:20px}
+@media(max-width:600px){.lbw{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-lookbook"><div class="wrap">
+  <div class="ptitle"><p class="small">Colección Casa Ajena · Fotos de colección</p><span class="out">Lookbook</span></div>
+  <div class="lbq rv"><span class="mart" aria-hidden="true"></span><p>Sentirse en casa, aunque la casa sea ajena.</p></div>
+  <div class="lbm"><figure class="rv"><img src="img/look-1.jpg" alt="Foto de la colección Casa Ajena" loading="lazy"></figure><figure class="rv"><img src="img/look-2.jpg" alt="Foto de la colección Casa Ajena" loading="lazy"></figure><figure class="rv"><img src="img/look-3.jpg" alt="Foto de la colección Casa Ajena" loading="lazy"></figure><figure class="rv"><img src="img/look-4.jpg" alt="Foto de la colección Casa Ajena" loading="lazy"></figure><figure class="rv"><img src="img/look-5.jpg" alt="Foto de la colección Casa Ajena" loading="lazy"></figure><figure class="rv"><img src="img/look-6.jpg" alt="Foto de la colección Casa Ajena" loading="lazy"></figure><figure class="rv"><img src="img/look-8.jpg" alt="Foto de la colección Casa Ajena" loading="lazy"></figure><figure class="rv"><img src="img/look-9.jpg" alt="Foto de la colección Casa Ajena" loading="lazy"></figure><figure class="rv"><img src="img/look-10.jpg" alt="Foto de la colección Casa Ajena" loading="lazy"></figure><figure class="rv"><img src="img/look-11.jpg" alt="Foto de la colección Casa Ajena" loading="lazy"></figure><figure class="rv"><img src="img/look-12.jpg" alt="Foto de la colección Casa Ajena" loading="lazy"></figure><figure class="rv"><img src="img/look-14.jpg" alt="Foto de la colección Casa Ajena" loading="lazy"></figure></div>
+  <div class="lbw rv"><img src="img/look-7.jpg" alt="Detalle de las faldas y etiqueta de la marca" loading="lazy"><img src="img/look-13.jpg" alt="Savage recostada junto a la piscina" loading="lazy"></div>
+</div></section>
+
+<!-- PRENDAS -->
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.filters button{background:none;border:1.5px solid var(--ink);color:var(--ink);font:inherit;font-size:14px;padding:10px 20px;min-height:44px;cursor:pointer;border-radius:40px}
+.filters button.act{background:var(--wine);color:var(--cream);border-color:var(--wine)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:clamp(28px,3vw,44px) clamp(12px,2vw,24px);padding-bottom:100px}
+.card{display:block;text-align:center}
+.card .im{position:relative;overflow:hidden;border-radius:50%/42%;aspect-ratio:.82;background:var(--soft)}
+.card .im img{position:absolute;inset:0;transition:opacity .7s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card .im img+img{opacity:0}.card:hover .im img+img{opacity:1}.card:hover .im img{transform:scale(calc(var(--z,1)*1.04))}
+.z{transform:scale(var(--z,1));transform-origin:50% 100%}
+.card .cw{font-size:13px;color:var(--wine);margin:10px 0 0}
+.card h3{font-size:24px;margin-top:16px}
+.card .tp{font-size:13px;color:var(--mute);margin:4px 0}
+.card .pr{color:var(--wine);font-weight:500}
+.sw{display:flex;justify-content:center;gap:6px;margin-top:8px;flex-wrap:wrap}
+.sw span{font-size:11px;border:1px solid var(--line);border-radius:40px;padding:2px 9px;color:var(--mute)}
+</style>
+<section class="view" id="v-prendas"><div class="wrap">
+  <div class="ptitle"><p class="small">Catálogo · Colección Casa Ajena</p><span class="out">Prendas</span></div>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</div>
+<div class="wrap perk rv">
+  <img src="img/tote-1.jpg" alt="Tote bag de tocuyo Fhernanda Cabrera" loading="lazy"><img src="img/tote-2.jpg" alt="Tote bag de tocuyo con el logo de la marca" loading="lazy">
+  <div class="tx"><p class="small">Regalo de la casa</p><h3>Tu tote bag de tocuyo</h3><p>Por compras mayores a S/ 100 llévate nuestra tote bag de tocuyo con la firma de la marca.</p><span class="g">Y envío gratis por compras mayores a S/ 200</span></div>
+</div>
+</section>
+
+<!-- PRENDA DETALLE -->
+<style>
+.pd{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);padding:clamp(32px,5vw,64px) 0 80px}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;scrollbar-width:none;border-radius:24px}
+.gal::-webkit-scrollbar{display:none}
+.gal div{flex:0 0 100%;aspect-ratio:3/4;scroll-snap-align:start;background:var(--soft);border-radius:24px;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:contain}
+.gal img.z[style]{object-fit:cover}
+.gbar{display:flex;align-items:center;gap:8px;margin-top:12px}
+.thumbs{display:flex;gap:8px;overflow-x:auto;flex:1;padding:2px}
+.thumbs button{flex:0 0 58px;height:72px;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:pointer;opacity:.55;outline:1.5px solid transparent;outline-offset:2px;background:var(--soft)}
+.thumbs button.act{opacity:1;outline-color:var(--wine)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.gbar>button,.sz button,.cl button{background:none;border:1.5px solid var(--ink);color:var(--ink);font:inherit;min-width:48px;min-height:44px;border-radius:40px;cursor:pointer;padding:0 16px}
+.info{position:sticky;top:96px;align-self:start}
+.info h1{font-size:clamp(44px,5.4vw,76px)}
+.price{font-size:24px;margin:8px 0 20px;color:var(--wine);font-weight:500}
+.lbl{font-size:13px;color:var(--mute);margin:18px 0 8px}
+.sz,.cl{display:flex;flex-wrap:wrap;gap:8px}
+.sz button.act,.cl button.act{background:var(--ink);color:var(--cream)}
+.cl button.act{background:var(--wine);border-color:var(--wine)}
+.order{margin-top:26px;background:var(--soft);border-radius:24px;padding:20px}
+.order .msg{font-size:14px;margin:0 0 14px}
+.ig{display:flex;align-items:center;justify-content:center;width:100%;background:var(--wine);color:var(--cream);border-radius:40px;padding:16px;font-size:15px;font-weight:400;min-height:54px;transition:background .3s}
+.ig:hover{background:var(--red)}
+.cp{margin-top:8px;width:100%;background:none;border:1.5px solid var(--ink);border-radius:40px;min-height:46px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+.combo{margin-top:24px;border-top:1px solid var(--line);padding-top:18px}
+.combo p{margin:0 0 12px;font-size:15px}.combo p a{color:var(--wine);text-decoration:underline;text-underline-offset:3px}
+.mini{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+.mini a{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:40px;padding:5px 16px 5px 5px;font-size:13px;line-height:1.3;transition:border-color .3s}
+.mini a:hover{border-color:var(--wine)}
+.mo{width:42px;height:52px;border-radius:50%/42%;overflow:hidden;flex:none;background:var(--soft)}.mo img{width:100%;height:100%;object-fit:cover}
+.shipn{margin:12px 0 0;font-size:13px;text-align:center;color:var(--ink)}
+.back{display:inline-block;margin-top:16px;font-size:14px;color:var(--mute);padding:10px 0}
+.spec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,64px);border-top:1px solid var(--line);padding:56px 0 90px;align-items:start}
+.spec h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:16px}
+.ficha{background:var(--soft);border-radius:50%/42%;aspect-ratio:.82;display:grid;place-items:center;padding:12%}
+.ficha i{display:block;width:100%;aspect-ratio:3/4;background:var(--wine);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0 18px}
+th,td{padding:12px 10px;text-align:center;border-bottom:1px solid var(--line)}
+thead th{background:var(--wine);color:var(--cream);font-weight:400}
+thead th:first-child{border-radius:16px 0 0 0}thead th:last-child{border-radius:0 16px 0 0}
+tbody th{text-align:left;font-weight:400;color:var(--mute);font-size:14px}
+.tip{border-left:3px solid var(--green);padding:4px 0 4px 14px;font-size:15px;margin:16px 0}
+.tela{display:inline-block;background:var(--blue);color:var(--cream);border-radius:40px;padding:8px 16px;font-size:14px}
+@media(max-width:820px){.pd,.spec{grid-template-columns:1fr}.info{position:static}.ficha{max-width:380px;margin:0 auto;width:100%}}
+</style>
+<section class="view" id="v-prenda"><div class="wrap" id="pdet"></div></section>
+
+<!-- NOSOTROS -->
+<style>
+.bs{padding:clamp(64px,9vw,120px) 0}
+.bs .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.bs h2{font-size:clamp(44px,6.4vw,92px);font-weight:600;letter-spacing:-.04em;line-height:.95}
+.bs p{font-size:17px;margin:0 0 16px;max-width:56ch}
+.bs .bar{display:block;width:min(100%,320px);height:5px;background:currentColor;margin-top:24px;border-radius:4px}
+.b1{background:var(--cream);color:var(--wine)}
+.b1 h2 em{font-style:normal;font-size:1.6em;line-height:0;vertical-align:-.2em}
+.b2{background:var(--ink);color:var(--cream)}
+.b2 h2{display:flex;flex-wrap:wrap;align-items:center;gap:.25em}
+.b2 .logo{width:min(100%,360px);color:var(--cream)}
+.b2 h3{font-size:28px;margin:28px 0 10px}
+.b3{background:var(--green);color:var(--ink)}
+.b4{background:var(--cream);color:var(--red)}
+.b5{background:var(--wine);color:var(--cream)}
+.b5 .wrap{align-items:start}
+.bs .ph2{border-radius:50%/42%;overflow:hidden;aspect-ratio:.82;max-width:420px}
+@media(max-width:760px){.bs .wrap{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-nosotros">
+  <div class="wrap"><div class="ptitle"><p class="small">La firma</p><span class="out">Nosotros</span></div></div>
+  <div class="bs b1"><div class="wrap">
+    <h2 class="rv">Qué es fhernanda cabrera<em>?</em></h2>
+    <div class="rv"><p>Fhernanda Cabrera es una marca peruana de ropa femenina ready-to-wear creada para construir un guardarropa completo: prendas para el día a día, ocasiones especiales, noche, playa, viajes y expresión personal. Su propuesta combina versatilidad, diseño, sensualidad sofisticada, calidad y una experiencia de marca cuidada.</p>
+    <p>La marca ocupa un espacio entre lo básico genérico y el lujo inaccesible. Una prenda puede ser sencilla, pero nunca desabrida: cada pieza debe tener intención, buen fit, materiales cuidados o un detalle que haga la diferencia.</p><span class="bar"></span></div>
+  </div></div>
+  <div class="bs b2"><div class="wrap">
+    <div class="rv"><h2>De Bleesh a</h2><span class="logo" role="img" aria-label="Fhernanda Cabrera" style="margin-top:12px"></span></div>
+    <div class="rv"><p>Tras 6 años bajo el nombre Bleesh, la marca evoluciona hacia una identidad más auténtica y personal. Fhernanda Cabrera nace como la expresión madura de una visión que siempre estuvo presente: ropa femenina con carácter, sensualidad y sofisticación peruana.</p>
+    <h3>La evolución.</h3><p>De una marca emergente a un brand con nombre propio: más personal, más estratégico y con una identidad visual y verbal completamente definida.</p><span class="bar"></span></div>
+  </div></div>
+  <div class="bs b3"><div class="wrap">
+    <h2 class="rv">Contexto &amp; oportunidad.</h2>
+    <div class="rv"><p>La moda femenina en Perú atraviesa un momento de transformación. El fast fashion internacional domina el volumen, pero deja un vacío enorme en el segmento medio-aspiracional: mujeres que buscan prendas con diseño, identidad y calidad, sin pagar precios de lujo. La demanda de marcas locales con propuesta estética propia está en franco crecimiento.</p>
+    <p>El auge del comercio digital, el poder de Instagram y TikTok como vitrinas de moda, y el surgimiento de una consumidora peruana más exigente y consciente abren una ventana única. Fhernanda Cabrera llega para ocupar ese espacio: moda ready-to-wear con alma peruana, sofisticación accesible y una identidad de marca que enamora antes de que la clienta vea el precio.</p><span class="bar"></span></div>
+  </div></div>
+  <div class="bs b4"><div class="wrap">
+    <h2 class="rv">Filosofía &amp; creencias.</h2>
+    <div class="rv"><p>Creemos que vestirse bien no debería requerir disfrazarse. Que lo básico puede tener carácter, que lo sexy puede ser elegante y que una prenda puede ser versátil sin volverse genérica.</p>
+    <p>Creemos en diseñar para la vida real: prendas que hagan la diferencia sin exigir una producción exagerada. Creemos en comprar mejor, en que el precio debe sentirse justificado y en construir piezas que sigan teniendo sentido años después.</p><span class="bar"></span></div>
+  </div></div>
+  <div class="bs b5"><div class="wrap">
+    <div class="rv"><h2>Propuesta de valor.</h2><p style="margin-top:24px">Fhernanda ofrece un guardarropa femenino versátil: piezas cotidianas elevadas, productos de noche, prendas especiales y categorías para playa, viaje, lencería y expresión más experimental. Todo parte de una misma exigencia: que la pieza tenga un porqué.</p></div>
+    <div class="rv"><p>No vendemos volumen por volumen. Construimos un armario con criterio: prendas que resuelven necesidades reales, elevan un outfit y pueden convivir durante años dentro del mismo universo de marca.</p><span class="bar"></span>
+    <a class="btn" href="#prendas" style="margin-top:32px">Ver la colección Casa Ajena</a></div>
+  </div></div>
+</section>
+
+<!-- CONTACTO -->
+<style>
+.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-bottom:90px}
+.ct a{border-radius:28px;padding:28px;display:block;color:var(--cream);background:var(--c);min-height:200px;transition:transform .5s}
+.ct a:hover{transform:translateY(-6px)}
+.ct h3{font-size:clamp(24px,2.8vw,34px);margin-top:48px;overflow-wrap:anywhere}
+.ct .small{color:inherit;opacity:.85}
+@media(max-width:760px){.ct{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-contacto"><div class="wrap">
+  <div class="ptitle"><p class="small">Pedidos y consultas</p><span class="out">Contacto</span>
+    <p style="max-width:46ch;margin-top:20px">Los pedidos se coordinan por mensaje directo en Instagram. Escríbenos con el nombre de la prenda, tu talla y el color que elegiste.</p></div>
+  <div class="ct">
+    <a href="https://www.instagram.com/fhernandacabrera/" target="_blank" rel="noopener" style="--c:var(--wine)"><span class="small">Instagram · pedidos</span><h3>@fhernandacabrera</h3></a>
+    <a href="https://www.tiktok.com/@fhernandacabreraa" target="_blank" rel="noopener" style="--c:var(--red)"><span class="small">TikTok</span><h3>@fhernandacabreraa</h3></a>
+    <a href="https://www.facebook.com/share/1EJ1cBX6TT/" target="_blank" rel="noopener" style="--c:var(--blue)"><span class="small">Facebook</span><h3>Fhernanda Cabrera</h3></a>
+  </div>
+</div></section>
+</main>
+
+<!-- CTA FINAL -->
+<style>
+.cta{background:var(--wine);color:var(--cream);position:relative;overflow:hidden}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding-top:clamp(64px,9vw,120px);padding-bottom:clamp(64px,9vw,120px)}
+.cta .out{display:block;font-size:clamp(64px,12vw,170px);color:var(--cream)}
+.cta h2{font-size:clamp(28px,3.6vw,46px);margin:18px 0 14px;max-width:20ch}
+.cta p{max-width:44ch;font-size:17px;opacity:.92}
+.cta .free{display:block;width:fit-content;background:var(--green);color:var(--ink);opacity:1;border-radius:40px;padding:6px 16px;font-size:15px;font-weight:400;margin:6px 0 0}
+.cta .go{display:inline-flex;align-items:center;justify-content:center;background:var(--cream);color:var(--wine);border-radius:40px;padding:16px 30px;font-size:16px;font-weight:500;min-height:56px;margin-top:24px;transition:background .3s,color .3s}
+.cta .go:hover{background:var(--red);color:var(--cream)}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.soc a{border:1.5px solid var(--cream);border-radius:40px;padding:10px 20px;font-size:14px;min-height:44px;display:inline-flex;align-items:center;transition:background .3s,color .3s}
+.soc a:hover{background:var(--cream);color:var(--wine)}
+.ctaart{position:relative;justify-self:center;width:min(100%,360px);aspect-ratio:.82;border-radius:50%/42%;background:var(--green);display:grid;justify-items:center;padding-top:11%}
+.ctaart>div{width:62%;aspect-ratio:.82;border-radius:50%/42%;background:var(--red);display:grid;place-items:center}
+.ctaart .mart{width:38%;color:var(--cream)}
+.ctaart .chip{position:absolute;bottom:9%;color:var(--ink);font-size:13px;font-weight:400}
+@media(max-width:760px){.cta .wrap{grid-template-columns:1fr}.ctaart{width:min(70%,280px)}}
+</style>
+<section class="cta" id="cta"><div class="wrap">
+  <div>
+    <span class="out">Pídela</span>
+    <h2>¿Ya elegiste tu favorita de Casa Ajena?</h2>
+    <p>Escríbenos por Instagram con el nombre de la prenda, tu talla y el color. Te respondemos para separarla y coordinar el pago y la entrega.</p>
+    <p class="free">Envío gratis en compras mayores a S/ 200 · Tote bag de regalo desde S/ 100.</p>
+    <a class="go" href="https://www.instagram.com/fhernandacabrera/" target="_blank" rel="noopener">Hacer mi pedido por Instagram</a>
+    <div class="soc"><a href="https://www.instagram.com/fhernandacabrera/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@fhernandacabreraa" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/share/1EJ1cBX6TT/" target="_blank" rel="noopener">Facebook</a></div>
+  </div>
+  <div class="ctaart" aria-hidden="true"><div><span class="mart"></span></div><span class="chip">@fhernandacabrera</span></div>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:var(--cream);padding:56px 0 28px}
+.ft{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
+.ft .logo{width:min(100%,320px)}
+.ft nav{display:flex;flex-wrap:wrap;gap:24px;font-size:15px}
+.ft nav a:hover{color:var(--green)}
+.ft .small{color:var(--cream);opacity:.65;grid-column:1/-1;margin:0}
+@media(max-width:600px){.ft{grid-template-columns:1fr}}
+</style>
+<footer><div class="wrap ft">
+  <a href="#home" aria-label="Inicio"><span class="logo"></span></a>
+  <nav><a href="https://www.instagram.com/fhernandacabrera/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@fhernandacabreraa" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/share/1EJ1cBX6TT/" target="_blank" rel="noopener">Facebook</a><a href="#prendas">Catálogo</a></nav>
+  <p class="small">© 2026 Fhernanda Cabrera · Lima · Pedidos por mensaje directo en Instagram</p>
+</div></footer>
+
+<script>
+{
+const IG='https://www.instagram.com/fhernandacabrera/';
+const DM='https://ig.me/m/fhernandacabrera';
+const f=(k,n)=>Array.from({length:n},(_,i)=>`img/${k}-${i+1}.jpg`);
+const P=[
+ {id:'savage',w:['the-romance'],wt:' en perla, abierta como capa para las noches frescas.',n:'Savage',t:'Vestido',cat:'vestidos',p:'S/ 229,90',
+  d:'Vestido ceñido al cuerpo de espalda descubierta y escote halter, con estampado animal print y acabado con flecos satinados. Disponible en dos versiones: Animal print Aqua y Animal print Esmeralda.',
+  tela:'94% poliéster · 6% spandex',
+  tip:'Confeccionado en tela elástica. Las medidas se toman en plano y en reposo, sin estirar. La tela cede y se adapta al cuerpo: elige XS/S para un calce más ajustado en cintura y torso, o M/L si buscas mayor amplitud.',
+  s:['XS-S','M-L'],
+  m:[['Busto ancho (delantero)','30 cm','36 cm'],['Ancho de cintura','56–58 cm (cede hasta 85 cm)','76 cm (cede hasta 104 cm)'],['Ancho de cadera','70–72 cm (cede hasta 92 cm)','83 cm (cede hasta 106 cm)'],['Largo del vestido','146 cm','146 cm']],
+  c:[{n:'Animal print Aqua',f:f('savage-aqua',3)},{n:'Animal print Esmeralda',f:f('savage-esm',3)}]},
+ {id:'the-romance',w:['pantry','marea-alta'],wt:': fluida arriba, con estructura abajo.',k:'romance',n:'The Romance',t:'Blusa',cat:'tops',p:'S/ 179,90',
+  d:'Blusa fluida y fresca de corte amplio, con mangas estilo murciélago y delicados bordes de encaje, disponible en tonos perla y azul esmeralda. Incluye una tira ajustable que permite ceñirla al cuerpo y estilizarla de múltiples maneras según cómo se amarre.',
+  tela:'72% poliéster · 28% nylon',
+  tip:'Medidas tomadas en plano. Como es una blusa amplia y fluida con tira regulable, elige según la amplitud que prefieras; al amarrarla se adapta y ciñe fácilmente a tu cuerpo.',
+  s:['XS-S','M-L'],
+  m:[['Ancho de torso','110 cm','130 cm'],['Largo total','57 cm','58 cm']],
+  c:[{n:'Perla',f:f('romance-perla',3)},{n:'Azul esmeralda',f:f('romance-azul',3)}]},
+ {id:'pantry',w:['la-vecina','la-botonera'],wt:' en el mismo tono o en contraste.',n:'Pantry',t:'Pantalón dos en uno',cat:'pantalones',p:'S/ 149,90',
+  d:'Pantalón dos en uno en tela drill, estilo palazzo de tiro a la cadera, teñido artesanal y calce ceñido en esa zona, con dos botones laterales para regular el ajuste, bolsillos funcionales con detalle decorativo de botones y ajuste en la basta para transformarlo en silueta globo.',
+  tela:'Drill rígido · 100% algodón',
+  tip:'Elige tu talla comparando sus medidas en plano con un pantalón tuyo de calce similar.',
+  s:['XS','S','M','L'],
+  m:[['Contorno de cintura (cadera alta)','77 cm','79 cm','81 cm','83 cm'],['Contorno de cadera','102 cm','104 cm','106 cm','108 cm'],['Tiro delantero','24 cm','24.5 cm','25 cm','25.5 cm'],['Contorno de muslo','63 cm','65 cm','67 cm','69 cm'],['Largo de entrepierna','76.5 cm','76.5 cm','76.5 cm','76.5 cm'],['Largo total','100 cm','100 cm','100 cm','100 cm']],
+  c:[{n:'Amarillo',f:f('pantry-amarillo',4)},{n:'Blanco',f:f('pantry-blanco',4)},{n:'Rosa',f:f('pantry-rosa',4)},{n:'Aqua',f:f('pantry-aqua',4)}]},
+ {id:'marea-alta',w:['la-vecina','la-botonera'],wt:' en blanco, para que el estampado sea protagonista.',k:'marea',n:'Marea Alta',t:'Minifalda de lentejuelas',cat:'faldas',p:'S/ 159,90',
+  d:'Minifalda estampada de lentejuelas de tiro a la cadera, con forro interno suave, cierre invisible para un acabado limpio y flecos de lentejuelas en la basta que aportan movimiento.',
+  tela:'Forro 100% rayón · Lentejuela 100% poliéster',
+  tip:'Medidas tomadas en plano y en reposo. El largo indicado corresponde al cuerpo de la falda, sin contar los flecos de lentejuelas. De calce entallado: compárala con una falda tuya similar.',
+  s:['XS','S','M','L'],
+  m:[['Contorno superior a la cadera','66 cm','70 cm','74 cm','78 cm'],['Contorno de cadera','88 cm','92 cm','96 cm','100 cm'],['Largo de falda (sin flecos)','26.5 cm','26.5 cm','26.5 cm','26.5 cm']],
+  c:[{n:'Estampado aqua',f:f('marea-aqua',3)},{n:'Estampado coral',f:f('marea-coral',3)}]},
+ {id:'la-botonera',w:['pantry','marea-alta'],wt:' para un look completo de Casa Ajena.',k:'botonera',n:'La Botonera',t:'Polo manga 3/4',cat:'tops',p:'S/ 79,90',
+  d:'Polo básico ceñido al cuerpo, de manga tres cuartos y cuello ancho, con dos botones en cada hombro y una cinta decorativa en la parte posterior de la espalda.',
+  tela:'Algodón pima peinado 50/1 · 100% algodón',
+  tip:'De corte ajustado: elige tu talla comparando sus medidas en plano con una prenda tuya ceñida. Si estás entre dos tallas, elige la que te dé más comodidad: el algodón cede suavemente.',
+  s:['XS','S','M','L'],
+  m:[['Busto ancho','82 cm','84 cm','86 cm','88 cm'],['Ancho de cintura','70 cm','72 cm','74 cm','76 cm'],['Largo','45 cm','46 cm','47 cm','48 cm']],
+  c:[{n:'Aqua',f:f('botonera-aqua',3)},{n:'Rosa',f:f('botonera-rosa',3)},{n:'Blanco',f:f('botonera-blanco',3)}]},
+ {id:'la-vecina',w:['pantry','marea-alta'],wt:': el básico que lo combina todo.',k:'vecina',n:'La Vecina',t:'Bividí de algodón',cat:'tops',p:'S/ 69,90',
+  d:'Bividí ceñido al cuerpo, confeccionado en doble tela de algodón, súper fresco para este verano y en colores básicos esenciales para tu armario, con tiras regulables para ajustar el calce a tu medida.',
+  tela:'Algodón pima peinado 50/1 · 100% algodón',
+  tip:'Medidas tomadas en plano y en reposo, sin estirar. Al ser de doble tela de algodón, el tejido estira para adaptarse al cuerpo; además, las tiras regulables permiten ajustar el calce a tu medida.',
+  s:['S','M','L'],
+  m:[['Contorno de busto','64.5 cm','68.5 cm','72.5 cm'],['Contorno de cintura','62 cm','66 cm','70 cm'],['Contorno de cadera','70 cm','74 cm','78 cm'],['Largo','32 cm','33.5 cm','35 cm']],
+  c:[{n:'Vainilla',f:f('vecina-vainilla',3)},{n:'Blanco',f:f('vecina-blanco',3)},{n:'Rosa',f:f('vecina-rosa',3)}]}
+];
+// Encuadre: acerca la foto hacia la parte de abajo (solo Pantry y Marea Alta)
+const Z={};
+const zs=src=>Z[src]?` style="--z:${Z[src]}"`:'';
+const num=p=>parseFloat(p.replace('S/','').replace('.','').replace(',','.'));
+const byId=id=>P.find(p=>p.id===id);
+const CAT=[['all','Todas'],['vestidos','Vestidos'],['tops','Tops'],['pantalones','Pantalones'],['faldas','Faldas']];
+const $=s=>document.querySelector(s);
+const cover=x=>[x.c[0].f[0],x.c[1]?x.c[1].f[0]:x.c[0].f[1]];
+const card=x=>{const[a,b]=cover(x);return `<a class="card rv" href="#prenda-${x.id}"><div class="im"><img class="ph z" src="${a}"${zs(a)} alt="${x.n}" loading="lazy">${b&&b!==a?`<img class="ph z" src="${b}"${zs(b)} alt="" loading="lazy">`:''}</div><h3>${x.n}</h3><p class="tp">${x.t}</p><p class="pr">${x.p}</p><div class="sw">${x.c.map(c=>`<span>${c.n}</span>`).join('')}</div><p class="cw">Combínalo con ${x.w.map(i=>byId(i).n).join(' o ')}</p></a>`};
+
+$('#cpills').innerHTML=P.map(x=>`<li><a href="#prenda-${x.id}">${x.n}</a></li>`).join('');
+$('#cgrid').innerHTML=P.map(card).join('');
+
+let fl='all';
+function grid(){
+ $('#filters').innerHTML=CAT.map(([k,n])=>`<button data-f="${k}" class="${fl===k?'act':''}">${n}</button>`).join('');
+ $('#grid').innerHTML=P.filter(x=>fl==='all'||x.cat===fl).map(card).join('');
+ obs();
+}
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(b){fl=b.dataset.f;grid()}});
+
+function combo(x){
+ const ws=x.w.map(byId),min=Math.min(...ws.map(w=>num(w.p)))+num(x.p);
+ return `<div class="combo"><p><b>Combínalo con</b> ${ws.map(w=>`<a href="#prenda-${w.id}">${w.n}</a>`).join(' o ')}${x.wt}</p>
+ <div class="mini">${ws.map(w=>`<a href="#prenda-${w.id}"><span class="mo"><img src="${w.c[0].f[0]}"${zs(w.c[0].f[0])} class="z" alt=""></span><span><b>${w.n}</b><br>${w.p}</span></a>`).join('')}</div>
+ ${min>200?`<p class="small">Juntas superan los S/ 200: tu envío es gratis.</p>`:''}</div>`}
+function prenda(id){
+ const x=P.find(p=>p.id===id)||P[0];let sz=x.s[0],ci=0;
+ const k=x.k||x.id;
+ const msg=()=>`Hola, quiero pedir ${x.n.toUpperCase()} (${x.p}) en talla ${sz}, color ${x.c[ci].n}. ¿Está disponible?`;
+ $('#pdet').innerHTML=`<div class="pd"><div><div class="gal" id="gal"></div>
+  <div class="gbar"><button data-d="-1" aria-label="Foto anterior">←</button><div class="thumbs" id="th"></div><button data-d="1" aria-label="Foto siguiente">→</button></div></div>
+ <div class="info"><p class="small"><a href="#coleccion-casa-ajena">Colección Casa Ajena</a> · ${x.t}</p><h1>${x.n}</h1><p class="price">${x.p}</p><p>${x.d}</p>
+ <p class="lbl">Color · <span id="cn"></span></p><div class="cl" id="cl">${x.c.map((c,i)=>`<button data-i="${i}">${c.n}</button>`).join('')}</div>
+ <p class="lbl">Talla</p><div class="sz" id="sz">${x.s.map(s=>`<button>${s}</button>`).join('')}</div>
+ ${combo(x)}
+ <div class="order"><p class="msg" id="msg"></p>
+  <a class="ig" href="${DM}" target="_blank" rel="noopener">Pedir por Instagram</a>
+  <button class="cp" id="cp">Copiar mensaje para enviarlo</button>
+  <p class="shipn">Tote bag de tocuyo de regalo por compras mayores a S/ 100 · Envío gratis desde S/ 200.</p></div>
+ <a class="back" href="#prendas">← Volver al catálogo</a></div></div>
+ <div class="spec"><div class="ficha"><i style="--m:url(fichas/${k}.png)" role="img" aria-label="Ficha técnica de ${x.n} con puntos de medición"></i></div>
+ <div><p class="small">Ficha técnica</p><h2>Guía de medidas</h2>
+  <div class="scroll"><table><thead><tr><th></th>${x.s.map(s=>`<th>${s}</th>`).join('')}</tr></thead><tbody>${x.m.map(r=>`<tr><th>${r[0]}</th>${r.slice(1).map(v=>`<td>${v}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+  <p class="tip">${x.tip}</p>
+  <p class="lbl">Información textil</p><span class="tela">${x.tela}</span></div></div>`;
+ const g=$('#gal'),th=$('#th');
+ function setC(i){ci=i;const fs=x.c[i].f;
+  g.innerHTML=fs.map(s=>`<div><img class="z" src="${s}"${zs(s)} alt="${x.n} en ${x.c[i].n}"></div>`).join('');g.scrollLeft=0;
+  th.innerHTML=fs.map((s,j)=>`<button data-j="${j}" class="${j?'':'act'}" aria-label="Ver foto ${j+1}"><img src="${s}" alt=""></button>`).join('');
+  [...$('#cl').children].forEach((b,j)=>b.classList.toggle('act',j===i));$('#cn').textContent=x.c[i].n;upd()}
+ function setS(b){sz=b.textContent;[...$('#sz').children].forEach(n=>n.classList.toggle('act',n===b));upd()}
+ function upd(){$('#msg').textContent='“'+msg()+'”'}
+ $('#cl').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setC(+b.dataset.i)});
+ $('#sz').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setS(b)});
+ th.addEventListener('click',e=>{const b=e.target.closest('button');if(b)g.scrollTo({left:g.clientWidth*+b.dataset.j,behavior:'smooth'})});
+ g.addEventListener('scroll',()=>{const j=Math.round(g.scrollLeft/g.clientWidth);[...th.children].forEach((n,i)=>n.classList.toggle('act',i===j))},{passive:true});
+ document.querySelectorAll('.gbar>button').forEach(b=>b.onclick=()=>g.scrollBy({left:g.clientWidth*+b.dataset.d,behavior:'smooth'}));
+ $('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(msg());$('#cp').textContent='¡Mensaje copiado! Pégalo en Instagram'}catch(e){$('#cp').textContent='Copia el mensaje de arriba'}};
+ setC(0);setS($('#sz').children[0]);
+}
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+function obs(){document.querySelectorAll('.view.on .rv:not(.in)').forEach(n=>io.observe(n))}
+
+function route(){
+ const h=location.hash.slice(1)||'home';let v=h;
+ if(h.startsWith('coleccion'))v='coleccion';
+ else if(h.startsWith('prenda-')){v='prenda';prenda(h.slice(7))}
+ else if(h==='prendas')grid();
+ if(!$('#v-'+v))v='home';
+ document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+ document.querySelectorAll('.links a').forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+h));
+ $('#cta').hidden=v==='contacto';
+ $('#menu').classList.remove('open');window.scrollTo(0,0);obs();
+}
+$('#bOpen').onclick=()=>$('#menu').classList.add('open');
+$('#bClose').onclick=()=>$('#menu').classList.remove('open');
+document.addEventListener('keydown',e=>{const g=$('#gal');if(g&&$('#v-prenda').classList.contains('on')&&(e.key==='ArrowRight'||e.key==='ArrowLeft'))g.scrollBy({left:g.clientWidth*(e.key==='ArrowRight'?1:-1),behavior:'smooth'})});
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
