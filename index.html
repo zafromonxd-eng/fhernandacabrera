@@ -674,7 +674,7 @@ const card=x=>`<article class="card" data-id="${x.id}"><div class="egg rv${COL[x
 <div class="sw" role="group" aria-label="Colores de ${x.n}">${x.c.map((c,i)=>`<button class="dot" data-i="${i}" aria-pressed="${!i}" aria-label="${c.n}" title="${c.n}" style="--s:${/^url/.test(sw(x,c))?'none':sw(x,c)}"><i style="background:${sw(x,c)}"></i></button>`).join('')}</div>
 <p class="cw">Combínalo con ${x.w.map(i=>byId(i).n).join(' o ')}</p></article>`;
 const picked={};/* color elegido en la tarjeta: la ficha abre en ese color */
-document.addEventListener('click',e=>{const d=e.target.closest('.dot');if(!d)return;const c=d.closest('.card'),x=byId(c.dataset.id),i=+d.dataset.i;picked[x.id]=i;press(d.parentNode,i);c.querySelector('.in').innerHTML=eggIn(x,i)});
+document.addEventListener('click',e=>{const d=e.target.closest('.dot');if(!d)return;const c=d.closest('.card'),x=byId(c.dataset.id),i=+d.dataset.i;picked[x.id]=i;press(d.parentNode,i);c.querySelector('.egg>.in').innerHTML=eggIn(x,i)});
 
 $('#cpills').innerHTML=P.map(x=>`<li><a href="#prenda-${x.id}" data-f="${x.c[0].f[0]}">${x.n}<span>${x.p}</span></a></li>`).join('');
 $('#cgrid').innerHTML=P.map(card).join('');
@@ -862,7 +862,7 @@ let first=true,from=null,at=[.5,.6];
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');from=null;if(!a)return;
  if(a.hash==='#main'){e.preventDefault();$('#main').focus();return}
  at=e.detail?[e.clientX/innerWidth,e.clientY/innerHeight]:[.5,.6];
- if(a.hash.startsWith('#prenda-'))from=a.closest('.card')?.querySelector('.in')||a.querySelector('.ov,.mo')},true);
+ if(a.hash.startsWith('#prenda-'))from=a.closest('.card')?.querySelector('.egg>.in')||a.querySelector('.ov,.mo')},true);
 function route(){
  const h=location.hash.slice(1)||'home',go=()=>pinta2(h);
  if($('#lb').open)$('#lb').close();if($('#bag').open)$('#bag').close();
