@@ -376,76 +376,38 @@ footer{background:var(--ink);color:var(--cream);--focus:var(--cream);padding:cla
 .ft .small{color:var(--cream);opacity:.72;grid-column:1/-1;border-top:1px solid rgb(251 248 235/.25);padding-top:20px}
 @media(max-width:760px){.ft{grid-template-columns:1fr}.ft nav{justify-content:start}body.buy footer{padding-bottom:110px}}
 
-/* Hallmark · redesign: full · page: Términos y Condiciones · brand: Fhernanda Cabrera (kept) · shape: Index-First + Pinned · hero: Index · copy: verbatim
-   waive 54: la numeración 1 a 9 es la del texto legal · posture: Full palette (campos de marca) */
-.thero{background:var(--red);color:var(--cream);--focus:var(--cream);overflow:clip}
-.thero .wrap{padding-block:clamp(30px,3.4vw,52px) calc(clamp(30px,3vw,46px) + 5vw)}
-.tcab{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end}
-.thero h1{font-size:clamp(58px,10.6vw,154px);line-height:.84;letter-spacing:-.055em;text-wrap:wrap}
-.tcab p{font-size:clamp(18px,1.4vw,20px);line-height:1.45;font-weight:500}
-.tcab .fecha{font-size:15px;font-weight:400;margin-top:14px}
-.thero a,.banda a{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;overflow-wrap:anywhere}
-.tov{display:flex;gap:clamp(6px,.8vw,12px);margin-top:clamp(30px,3.6vw,56px)}
-.tov .pz{background:none;border:0;padding:0;text-align:center;color:inherit}
-.tov .pz .ov{aspect-ratio:.6}.tov .pz.k .ov{box-shadow:none}
-.tov .pz img{clip-path:inset(46% 17% 5% 17% round 50%/42%)}
-.tov .nm{font-size:clamp(15px,1.12vw,17px);line-height:1.15;letter-spacing:-.01em}
-@media(hover:hover){.tov .pz:hover img{clip-path:inset(0% 0% 0% 0% round 50%/42%)}.tov .pz:hover .ov{transform:translateY(-10px)}}
-.tov .pz:focus-visible img{clip-path:inset(0% 0% 0% 0% round 50%/42%)}
-
-.tpiso{position:relative}
-.banda{position:relative;background:var(--bg);color:var(--fg);--focus:var(--fg);margin-top:-5vw;border-radius:50% 50% 0 0/5vw 5vw 0 0}
-.t-cream{--bg:var(--cream);--fg:var(--ink);--hd:var(--wine);--ln:var(--ink)}
-.t-green{--bg:var(--green);--fg:var(--ink);--hd:var(--wine);--ln:var(--ink)}
-.t-wine{--bg:var(--wine);--fg:var(--cream);--hd:var(--cream);--ln:var(--cream)}
-.t-blue{--bg:var(--blue);--fg:var(--ink);--hd:var(--cream);--ln:var(--ink)}
-.t-ink{--bg:var(--ink);--fg:var(--cream);--hd:var(--cream);--ln:var(--cream)}
-.banda .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(32px,6vw,100px);align-items:center;min-height:min(100svh,900px);padding-block:clamp(110px,11vw,170px) calc(clamp(80px,8vw,120px) + 5vw)}
-.btx{grid-column:2;padding-right:clamp(56px,6vw,84px)}
-.banda h2{color:var(--hd);font-size:clamp(40px,5.1vw,82px);line-height:.94;margin-bottom:clamp(24px,2.8vw,44px)}
-.banda .gran{font-family:var(--display);font-weight:500;font-size:clamp(23px,2.15vw,33px);line-height:1.28;letter-spacing:-.02em}
-.banda ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(20px,2.6vw,40px)}
-.banda li{grid-column:1/-1;border-top:1.5px solid var(--ln);padding:18px 0 22px;font-size:18px;line-height:1.55}
-.banda li p{max-width:62ch}.banda strong{font-weight:600}
-.banda li.par{grid-column:auto;padding-bottom:30px}
-.banda h3{color:var(--hd);font-size:clamp(25px,2.1vw,34px);line-height:1.05;margin-bottom:10px}
-.banda li.par h3{font-size:clamp(27px,2.7vw,42px)}
-.banda .egg{display:none}
-
-.tcapa{position:absolute;inset:0;z-index:3;pointer-events:none}.tpin{position:sticky;top:0;height:100svh}
-.tpin .wrap{height:100%;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(32px,6vw,100px);align-items:center;position:relative}
-.tpin .egg{width:min(100%,calc(70svh*.82));justify-self:center;transition:background .7s var(--ease),transform .9s var(--ease);transform:rotate(var(--r,-3deg))}
-.tpin .in img{clip-path:inset(100% 30% 0 30% round 50%/42%);z-index:0}
-.tpin .in img.prev{clip-path:none;z-index:1}
-.tpin .in img.on{clip-path:inset(0 0 0 0 round 0%/0%);z-index:2;transition:clip-path .9s var(--io)}
-.tpin img.fi,.banda .fi img{object-fit:contain!important;padding:5%;background:var(--wine)}
-.riel{position:absolute;right:var(--pad);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:5px;pointer-events:auto}
-.riel button{width:38px;height:46px;padding:0;border:1.5px solid var(--ink);border-radius:var(--egg);background:var(--cream);color:var(--ink);font-weight:500;transition:transform .4s var(--ease),background .3s,color .3s,border-color .3s}
-.riel button:hover{transform:scale(1.12)}.riel button[aria-current]{background:var(--wine);color:var(--cream);border-color:var(--cream);transform:scale(1.16)}
-.riel button:focus-visible{outline-color:var(--ink);box-shadow:0 0 0 4px var(--cream)}
-.tpill{display:none}
-
-#tsheet{position:fixed;inset:auto 0 0;margin:0;width:100%;max-height:86dvh;border-radius:36px 36px 0 0;overflow-y:auto}
-#tsheet[open]{animation:sube .5s var(--ease)}@keyframes sube{from{transform:translateY(100%)}}
-#tsheet .ic{background:var(--soft)}#tsheet ul{list-style:none;margin:0;padding:0 28px calc(24px + env(safe-area-inset-bottom))}
-#tsheet li button{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:13px 0;font-family:var(--display);font-weight:600;font-size:20px;line-height:1.15;letter-spacing:-.02em}
-#tsheet li button[aria-current]{color:var(--red)}
-@media(max-width:940px){
-.tcab{grid-template-columns:minmax(0,1fr)}.thero h1{font-size:clamp(50px,16.4vw,150px)}
-.thero .wrap{padding-right:0}.tcab{padding-right:var(--pad)}
-.tov{overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding:10px var(--pad) 4px 0;margin-top:20px}.tov::-webkit-scrollbar{display:none}
-.tov .pz{flex:0 0 clamp(116px,31vw,170px);scroll-snap-align:start}
-.tcapa{display:none}
-.banda,.thero .wrap{--k:44px}
-.banda .wrap{display:block;min-height:0;padding-block:0 calc(84px + 5vw)}
-.banda{scroll-margin-top:96px}.banda .egg{display:block;width:clamp(128px,37vw,240px);margin:0 0 28px auto;transform:translateY(-34px) rotate(5deg);margin-bottom:-6px}
-.banda:nth-of-type(even) .egg{margin-left:0;transform:translateY(-34px) rotate(-5deg)}
-.btx{padding-right:0}.banda h2{font-size:clamp(38px,10.6vw,76px)}
-.tpill{position:fixed;z-index:14;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;max-width:calc(100% - 32px);min-height:52px;padding:5px 22px 5px 7px;border:1.5px solid var(--cream);border-radius:40px;background:var(--ink);color:var(--cream);font-weight:500;transform:translate(-50%,180%);visibility:hidden;transition:transform .5s var(--ease),visibility 0s .5s}
-.tpill.show{transform:translate(-50%,0);visibility:visible;transition:transform .5s var(--ease)}
-.tpill b{flex:none;display:grid;place-items:center;width:34px;height:41px;border-radius:var(--egg);background:var(--red);font-weight:500}
-.tpill span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
-@media(max-width:480px){.banda ul{grid-template-columns:minmax(0,1fr)}}
+/* Términos: una columna de lectura; el fondo de la página cambia de tono con la sección (data-tono en <html>) */
+:root{--t-crema:var(--cream);--t-verde:#E7F0CF;--t-azul:#D9EAED;--t-vino:#F4DEE5}
+[data-tono=crema]{--tono:var(--t-crema)}[data-tono=verde]{--tono:var(--t-verde)}[data-tono=azul]{--tono:var(--t-azul)}[data-tono=vino]{--tono:var(--t-vino)}
+#v-terminos{background-color:var(--tono);color:var(--ink);transition:background-color 1.1s var(--ease)}
+body:has(#v-terminos.on) header{background-color:var(--tono);transition:transform .5s var(--ease),background-color 1.1s var(--ease)}
+#v-terminos a{color:var(--wine);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;overflow-wrap:anywhere}
+.thero{padding-block:clamp(56px,7vw,112px) clamp(44px,5vw,80px)}
+.thero h1{color:var(--wine);font-size:clamp(50px,8.6vw,126px);line-height:.92;letter-spacing:-.05em;margin-bottom:clamp(24px,3vw,44px)}
+.thero p{font-size:clamp(19px,1.6vw,23px);line-height:1.5;max-width:58ch}
+.thero .fecha{font-size:16px;color:#57524a;margin-top:18px}
+.tcols{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(40px,6vw,96px);align-items:start;padding-bottom:clamp(40px,5vw,80px)}
+.tnav{position:sticky;top:calc(var(--hh) + 6px);padding-top:clamp(28px,3vw,44px)}
+.tnav ol,#tsheet ol,.tsec ul{list-style:none;margin:0;padding:0}
+.tnav button{background:none;border:0;padding:8px 0;min-height:40px;text-align:left;font-size:16px;line-height:1.35;color:#57524a;transition:color .3s}
+.tnav button:hover{color:var(--wine)}.tnav button[aria-current]{color:var(--wine);font-weight:600}
+.tsec{padding-block:clamp(28px,3vw,44px) clamp(56px,6vw,96px);scroll-margin-top:60px}.js .tsec.rv{transform:translateY(16px)}.js .tsec.rv.in{transform:none}
+.tsec h2{color:var(--wine);font-size:clamp(32px,3.5vw,52px);line-height:1.02;margin-bottom:clamp(20px,2vw,30px)}
+.tsec li,.tsec .uno{font-size:18px;line-height:1.65}.tsec p{max-width:70ch}.tsec li{border-top:1px solid rgb(32 32 32/.22);padding:18px 0 20px}.tsec strong{font-weight:600}
+.tsec h3{color:var(--wine);font-size:23px;line-height:1.15;margin-bottom:6px}
+.tbar{display:none}
+#tsheet{position:fixed;inset:auto 0 0;margin:0;width:100%;max-height:86dvh;border-radius:20px 20px 0 0;overflow-y:auto}
+#tsheet[open]{animation:sube .45s var(--ease)}@keyframes sube{from{transform:translateY(100%)}}
+#tsheet .ic{background:none}#tsheet .ic:hover{background:var(--wine)}#tsheet ol{padding:0 28px calc(24px + env(safe-area-inset-bottom))}#tsheet .bh h2{font-size:32px}
+#tsheet li button{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:14px 0;font-size:17px;line-height:1.3}
+#tsheet li button[aria-current]{color:var(--wine);font-weight:600}
+@media(min-width:941px){.thero h1{white-space:nowrap}}
+@media(max-width:940px){.tnav{display:none}.tcols{display:block}.thero p{font-size:clamp(17px,5.1vw,21px)}.thero .fecha{font-size:15px}.thero h1{font-size:clamp(46px,14.6vw,124px)}
+.tbar{position:sticky;top:var(--hh);z-index:12;display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:50px;padding:0 var(--pad);border:0;border-block:1px solid rgb(32 32 32/.22);background-color:var(--tono);color:var(--wine);font-weight:600;font-size:16px;text-align:left;transition:top .5s var(--ease),background-color 1.1s var(--ease)}
+body:has(header.up) .tbar{top:0}
+.tbar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tbar svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tsec{padding-top:36px;scroll-margin-top:98px}}
+html[data-vt=suave]::view-transition-new(root){animation:aparece .5s ease both}
 .ft .leg{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 28px}.leg a{text-decoration:underline;text-underline-offset:4px}
 .menu .mleg{font:500 17px/1.4 var(--body);letter-spacing:0;margin-top:26px;padding:10px 0;text-decoration:underline;text-underline-offset:4px}
 .bf p a{color:var(--wine);text-decoration:underline;text-underline-offset:3px}
@@ -638,54 +600,35 @@ html[data-vt=pieza]::view-transition-new(root){animation:aparece .5s ease both}
 </div></section>
 <!-- TÉRMINOS Y CONDICIONES -->
 <section class="view" id="v-terminos">
-  <div class="thero"><div class="wrap">
-    <div class="tcab"><h1>Términos y Condiciones</h1><div><p>Al realizar una compra o participar en una dinámica en <a href="#home">https://www.fhernandacabrera.com/</a> o a través de nuestros canales oficiales en Instagram, aceptas las condiciones detalladas a continuación.</p><p class="fecha">CASA AJENA. Última actualización: diciembre de 2026</p></div></div>
-    <nav class="tov" aria-label="Secciones"><button class="pz k" data-t="t1" style="--c:var(--cream)"><span class="ov"><img src="img/look-3.jpg" alt="" loading="lazy" style="object-position:50% 40%"></span><span class="nm">1. Sobre la marca y la disponibilidad de prendas</span></button><button class="pz" data-t="t2" style="--c:var(--green)"><span class="ov"><img src="img/marea-coral-3.jpg" alt="" loading="lazy" style="object-position:40% 50%"></span><span class="nm">2. Pagos y confirmación de pedidos</span></button><button class="pz" data-t="t3" style="--c:var(--wine)"><span class="ov"><img src="img/pantry-amarillo-4.jpg" alt="" style="object-position:50% 45%"></span><span class="nm">3. Tallas y guía de medidas</span></button><button class="pz k" data-t="t4" style="--c:var(--cream)"><span class="ov"><img src="img/pantry-aqua-4.jpg" alt="" loading="lazy" style="object-position:60% 40%"></span><span class="nm">4. Plazos de despacho</span></button><button class="pz" data-t="t5" style="--c:var(--blue)"><span class="ov"><img src="img/look-1.jpg" alt="" loading="lazy" style="object-position:50% 58%"></span><span class="nm">5. Envíos y entregas</span></button><button class="pz k" data-t="t6" style="--c:var(--cream)"><span class="ov"><img src="img/botonera-rosa-3.jpg" alt="" loading="lazy" style="object-position:60% 60%"></span><span class="nm">6. Cambios de talla y devoluciones</span></button><button class="pz" data-t="t7" style="--c:var(--ink)"><span class="ov"><img src="img/tote-1.jpg" alt="" loading="lazy" style="object-position:60% 80%"></span><span class="nm">7. Sorteos, promociones y tarjetas de regalo</span></button><button class="pz" data-t="t8" style="--c:var(--green)"><span class="ov"><img src="img/marea-aqua-3.jpg" alt="" loading="lazy" style="object-position:50% 50%"></span><span class="nm">8. Apariencia de las prendas y uso de contenido</span></button><button class="pz k" data-t="t9" style="--c:var(--cream)"><span class="ov"><img src="img/look-6.jpg" alt="" loading="lazy" style="object-position:50% 45%"></span><span class="nm">9. Actualizaciones y contacto</span></button></nav>
-  </div></div>
-  <div class="tpiso" id="tpiso">
-    <div class="tcapa"><div class="tpin"><div class="wrap"><div class="egg" aria-hidden="true"><div class="in"><img src="img/look-3.jpg" alt="" loading="lazy" style="object-position:50% 40%" class=""><img src="img/marea-coral-3.jpg" alt="" loading="lazy" style="object-position:40% 50%" class=""><img src="fichas/pantry.png" alt="" loading="lazy" style="object-position:50% 50%" class="fi"><img src="img/pantry-aqua-4.jpg" alt="" loading="lazy" style="object-position:60% 40%" class=""><img src="img/look-1.jpg" alt="" loading="lazy" style="object-position:50% 58%" class=""><img src="img/botonera-rosa-3.jpg" alt="" loading="lazy" style="object-position:60% 60%" class=""><img src="img/tote-1.jpg" alt="" loading="lazy" style="object-position:60% 80%" class=""><img src="img/marea-aqua-3.jpg" alt="" loading="lazy" style="object-position:50% 50%" class=""><img src="img/look-6.jpg" alt="" loading="lazy" style="object-position:50% 45%" class=""></div></div><nav class="riel" id="riel" aria-label="Ir a la sección"><button data-t="t1" aria-label="1. Sobre la marca y la disponibilidad de prendas" title="Sobre la marca y la disponibilidad de prendas">1</button><button data-t="t2" aria-label="2. Pagos y confirmación de pedidos" title="Pagos y confirmación de pedidos">2</button><button data-t="t3" aria-label="3. Tallas y guía de medidas" title="Tallas y guía de medidas">3</button><button data-t="t4" aria-label="4. Plazos de despacho" title="Plazos de despacho">4</button><button data-t="t5" aria-label="5. Envíos y entregas" title="Envíos y entregas">5</button><button data-t="t6" aria-label="6. Cambios de talla y devoluciones" title="Cambios de talla y devoluciones">6</button><button data-t="t7" aria-label="7. Sorteos, promociones y tarjetas de regalo" title="Sorteos, promociones y tarjetas de regalo">7</button><button data-t="t8" aria-label="8. Apariencia de las prendas y uso de contenido" title="Apariencia de las prendas y uso de contenido">8</button><button data-t="t9" aria-label="9. Actualizaciones y contacto" title="Actualizaciones y contacto">9</button></nav></div></div></div>
-    <section class="banda t-cream" id="t1" data-n="1" data-c="blue"><div class="wrap">
-     <div class="egg" aria-hidden="true" style="--c:var(--blue)"><div class="in"><img src="img/look-3.jpg" alt="" loading="lazy" style="object-position:50% 40%"></div></div>
-     <div class="btx"><h2>1. Sobre la marca y la disponibilidad de prendas</h2>
-     <p class="gran">CASA AJENA es una marca independiente de moda slow fashion gestionada por Fhernanda Cabrera desde Lima, Perú, sin tienda física. Nuestras colecciones se manejan en stock limitado (pocas unidades disponibles por modelo) y mediante prendas a pedido según disponibilidad de tela o confección.</p></div></div></section>
-    <section class="banda t-green" id="t2" data-n="2" data-c="wine"><div class="wrap">
-     <div class="egg" aria-hidden="true" style="--c:var(--wine)"><div class="in"><img src="img/marea-coral-3.jpg" alt="" loading="lazy" style="object-position:40% 50%"></div></div>
-     <div class="btx"><h2>2. Pagos y confirmación de pedidos</h2>
-     <ul><li>Todos los precios están expresados en soles peruanos (S/).</li><li>Los únicos métodos de pago disponibles son: <strong>transferencia bancaria, tarjeta de crédito, Yape o Plin</strong>, exclusivamente en los bancos establecidos por la marca e informados al momento de la compra.</li><li>La única modalidad aceptada es el <strong>pago completo (100%)</strong>. No trabajamos con adelantos parciales, pagos fraccionados directamente con la marca ni pagos contra entrega.</li><li><strong>No se separan prendas sin haber completado el pago.</strong> Un pedido se considera confirmado —y se reserva de nuestro stock disponible o ingresa a confección cuando corresponda— únicamente después de que verifiquemos o se apruebe el abono total.</li></ul></div></div></section>
-    <section class="banda t-wine" id="t3" data-n="3" data-c="green"><div class="wrap">
-     <div class="egg fi" aria-hidden="true" style="--c:var(--green)"><div class="in"><img src="fichas/pantry.png" alt="" loading="lazy" style="object-position:50% 50%"></div></div>
-     <div class="btx"><h2>3. Tallas y guía de medidas</h2>
-     <ul><li>Antes de confirmar tu pago, es responsabilidad de la clienta revisar la <strong>tabla de medidas</strong> disponible en <a href="#prendas">https://www.fhernandacabrera.com/</a> para elegir la talla adecuada.</li><li>Dado que manejamos pocas unidades por modelo y prendas a pedido, te recomendamos <strong>medir una prenda similar</strong> o verificar tus medidas frente a la tabla antes de pagar.</li></ul></div></div></section>
-    <section class="banda t-cream" id="t4" data-n="4" data-c="red"><div class="wrap">
-     <div class="egg" aria-hidden="true" style="--c:var(--red)"><div class="in"><img src="img/pantry-aqua-4.jpg" alt="" loading="lazy" style="object-position:60% 40%"></div></div>
-     <div class="btx"><h2>4. Plazos de despacho</h2>
-     <p class="gran">Una vez confirmado el pago total, el pedido se coordina y despacha según los días de reparto vigentes e informados al momento de la compra (y, cuando se trate de una prenda a pedido, según el plazo de confección indicado al comprar).</p></div></div></section>
-    <section class="banda t-blue" id="t5" data-n="5" data-c="wine"><div class="wrap">
-     <div class="egg" aria-hidden="true" style="--c:var(--wine)"><div class="in"><img src="img/look-1.jpg" alt="" loading="lazy" style="object-position:50% 58%"></div></div>
-     <div class="btx"><h2>5. Envíos y entregas</h2>
-     <ul><li>No contamos con local de recojo presencial permanente; <strong>todos los pedidos se entregan mediante envío</strong>.</li><li class="par"><h3>Lima Metropolitana:</h3> <p>envíos a domicilio mediante motorizado.</p></li><li class="par"><h3>Provincias:</h3> <p>envíos mediante Olva Courier a la dirección o agencia indicada en la orden.</p></li><li><strong>El costo de envío corre por cuenta de la clienta</strong>, salvo que una promoción específica indique lo contrario.</li><li>Es responsabilidad de la clienta brindar <strong>datos completos y exactos</strong> (dirección, referencia, distrito o provincia, nombre de quien recibe y teléfono de contacto). Si no es posible concretar la entrega por ausencia o datos incorrectos, el costo de reprogramación o reenvío será asumido por la clienta.</li><li>Una vez entregado el paquete a Olva Courier, los tiempos de traslado y manejo en ruta dependen exclusivamente del courier; CASA AJENA brindará los datos del comprobante de envío para su seguimiento.</li></ul></div></div></section>
-    <section class="banda t-cream" id="t6" data-n="6" data-c="green"><div class="wrap">
-     <div class="egg" aria-hidden="true" style="--c:var(--green)"><div class="in"><img src="img/botonera-rosa-3.jpg" alt="" loading="lazy" style="object-position:60% 60%"></div></div>
-     <div class="btx"><h2>6. Cambios de talla y devoluciones</h2>
-     <ul><li class="tit"><h3>Cambios de talla:</h3> <p>Se aceptan cambios de talla sujetos a disponibilidad de nuestro stock limitado o de tela/confección en la nueva talla solicitada. Para solicitarlo, debes escribirnos apenas recibas el pedido y la prenda debe encontrarse en <strong>perfecto estado: sin uso, sin lavar, sin manchas, olores ni daños, y con sus etiquetas y empaque original</strong>.</p></li><li class="tit"><h3>Costo del cambio:</h3> <p>Todo costo de envío de ida y vuelta por motorizado (o por courier en provincias) para gestionar el cambio de talla es asumido por la clienta.</p></li><li class="tit"><h3>Devoluciones y reembolsos:</h3> <p>Al tratarse de prendas de stock limitado o confeccionadas a pedido, no se realizan devoluciones ni reembolsos de dinero por cambio de opinión una vez confirmado el pago. Si una prenda llegara con alguna falla de confección evidente o un error de envío atribuible a CASA AJENA, coordinaremos la revisión y solución correspondiente <strong>sin costo de envío adicional</strong>.</p></li></ul></div></div></section>
-    <section class="banda t-ink" id="t7" data-n="7" data-c="red"><div class="wrap">
-     <div class="egg" aria-hidden="true" style="--c:var(--red)"><div class="in"><img src="img/tote-1.jpg" alt="" loading="lazy" style="object-position:60% 80%"></div></div>
-     <div class="btx"><h2>7. Sorteos, promociones y tarjetas de regalo</h2>
-     <ul><li>Las tarjetas de regalo y premios obtenidos en sorteos o dinámicas de CASA AJENA <strong>no son canjeables por dinero en efectivo</strong>, ni total ni parcialmente.</li><li>En el caso de premios de sorteos, <strong>los costos de envío no están incluidos</strong> y corren por cuenta de la ganadora (salvo que las bases publicadas de un sorteo indiquen expresamente lo contrario).</li><li>Cualquier prenda o compra adicional fuera del premio obtenido tendrá su precio regular correspondiente y generará un costo extra de envío al momento de coordinar el despacho.</li></ul></div></div></section>
-    <section class="banda t-green" id="t8" data-n="8" data-c="wine"><div class="wrap">
-     <div class="egg" aria-hidden="true" style="--c:var(--wine)"><div class="in"><img src="img/marea-aqua-3.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div></div>
-     <div class="btx"><h2>8. Apariencia de las prendas y uso de contenido</h2>
-     <ul><li>Los tonos y colores de las telas <strong>pueden variar ligeramente</strong> entre las fotografías y la prenda física debido a la iluminación y la calibración de cada pantalla.</li><li>Las fotografías, diseños, bocetos, gráficos y textos de fhernandacabrera.com y de las redes sociales de CASA AJENA <strong>son propiedad de la marca</strong> y no pueden reproducirse ni utilizarse con fines comerciales sin autorización previa.</li></ul></div></div></section>
-    <section class="banda t-cream" id="t9" data-n="9" data-c="blue"><div class="wrap">
-     <div class="egg" aria-hidden="true" style="--c:var(--blue)"><div class="in"><img src="img/look-6.jpg" alt="" loading="lazy" style="object-position:50% 45%"></div></div>
-     <div class="btx"><h2>9. Actualizaciones y contacto</h2>
-     <ul><li>FHERNANDA CABRERA puede actualizar estos Términos y Condiciones para futuros lanzamientos o colecciones; para cada compra aplican <strong>las condiciones vigentes en la fecha en que se realizó el pago</strong>.</li><li>Para dudas, seguimiento de envíos o solicitud de cambios de talla, puedes escribirnos por mensaje directo en nuestra <a href="https://www.instagram.com/fhernandacabrera/" target="_blank" rel="noopener">cuenta oficial de Instagram</a> o a través de <a href="#contacto">https://www.fhernandacabrera.com/</a>.</li></ul></div></div></section>
+  <div class="wrap thero"><h1>Términos y Condiciones</h1><p>Al realizar una compra o participar en una dinámica en <a href="#home">https://www.fhernandacabrera.com/</a> o a través de nuestros canales oficiales en Instagram, aceptas las condiciones detalladas a continuación.</p><p class="fecha">CASA AJENA. Última actualización: diciembre de 2026</p></div>
+  <button class="tbar" id="tbar" aria-haspopup="dialog"><span>1. Sobre la marca y la disponibilidad de prendas</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+  <div class="wrap tcols">
+    <nav class="tnav" aria-label="Secciones"><ol><li><button data-t="t1">1. Sobre la marca y la disponibilidad de prendas</button></li><li><button data-t="t2">2. Pagos y confirmación de pedidos</button></li><li><button data-t="t3">3. Tallas y guía de medidas</button></li><li><button data-t="t4">4. Plazos de despacho</button></li><li><button data-t="t5">5. Envíos y entregas</button></li><li><button data-t="t6">6. Cambios de talla y devoluciones</button></li><li><button data-t="t7">7. Sorteos, promociones y tarjetas de regalo</button></li><li><button data-t="t8">8. Apariencia de las prendas y uso de contenido</button></li><li><button data-t="t9">9. Actualizaciones y contacto</button></li></ol></nav>
+    <div class="ttxt">
+      <section class="tsec rv" id="t1" data-tono="crema"><h2>1. Sobre la marca y la disponibilidad de prendas</h2>
+      <p class="uno">CASA AJENA es una marca independiente de moda slow fashion gestionada por Fhernanda Cabrera desde Lima, Perú, sin tienda física. Nuestras colecciones se manejan en stock limitado (pocas unidades disponibles por modelo) y mediante prendas a pedido según disponibilidad de tela o confección.</p></section>
+      <section class="tsec rv" id="t2" data-tono="verde"><h2>2. Pagos y confirmación de pedidos</h2>
+      <ul><li><p>Todos los precios están expresados en soles peruanos (S/).</p></li><li><p>Los únicos métodos de pago disponibles son: <strong>transferencia bancaria, tarjeta de crédito, Yape o Plin</strong>, exclusivamente en los bancos establecidos por la marca e informados al momento de la compra.</p></li><li><p>La única modalidad aceptada es el <strong>pago completo (100%)</strong>. No trabajamos con adelantos parciales, pagos fraccionados directamente con la marca ni pagos contra entrega.</p></li><li><p><strong>No se separan prendas sin haber completado el pago.</strong> Un pedido se considera confirmado —y se reserva de nuestro stock disponible o ingresa a confección cuando corresponda— únicamente después de que verifiquemos o se apruebe el abono total.</p></li></ul></section>
+      <section class="tsec rv" id="t3" data-tono="verde"><h2>3. Tallas y guía de medidas</h2>
+      <ul><li><p>Antes de confirmar tu pago, es responsabilidad de la clienta revisar la <strong>tabla de medidas</strong> disponible en <a href="#prendas">https://www.fhernandacabrera.com/</a> para elegir la talla adecuada.</p></li><li><p>Dado que manejamos pocas unidades por modelo y prendas a pedido, te recomendamos <strong>medir una prenda similar</strong> o verificar tus medidas frente a la tabla antes de pagar.</p></li></ul></section>
+      <section class="tsec rv" id="t4" data-tono="azul"><h2>4. Plazos de despacho</h2>
+      <p class="uno">Una vez confirmado el pago total, el pedido se coordina y despacha según los días de reparto vigentes e informados al momento de la compra (y, cuando se trate de una prenda a pedido, según el plazo de confección indicado al comprar).</p></section>
+      <section class="tsec rv" id="t5" data-tono="azul"><h2>5. Envíos y entregas</h2>
+      <ul><li><p>No contamos con local de recojo presencial permanente; <strong>todos los pedidos se entregan mediante envío</strong>.</p></li><li><h3>Lima Metropolitana:</h3> <p>envíos a domicilio mediante motorizado.</p></li><li><h3>Provincias:</h3> <p>envíos mediante Olva Courier a la dirección o agencia indicada en la orden.</p></li><li><p><strong>El costo de envío corre por cuenta de la clienta</strong>, salvo que una promoción específica indique lo contrario.</p></li><li><p>Es responsabilidad de la clienta brindar <strong>datos completos y exactos</strong> (dirección, referencia, distrito o provincia, nombre de quien recibe y teléfono de contacto). Si no es posible concretar la entrega por ausencia o datos incorrectos, el costo de reprogramación o reenvío será asumido por la clienta.</p></li><li><p>Una vez entregado el paquete a Olva Courier, los tiempos de traslado y manejo en ruta dependen exclusivamente del courier; CASA AJENA brindará los datos del comprobante de envío para su seguimiento.</p></li></ul></section>
+      <section class="tsec rv" id="t6" data-tono="vino"><h2>6. Cambios de talla y devoluciones</h2>
+      <ul><li><h3>Cambios de talla:</h3> <p>Se aceptan cambios de talla sujetos a disponibilidad de nuestro stock limitado o de tela/confección en la nueva talla solicitada. Para solicitarlo, debes escribirnos apenas recibas el pedido y la prenda debe encontrarse en <strong>perfecto estado: sin uso, sin lavar, sin manchas, olores ni daños, y con sus etiquetas y empaque original</strong>.</p></li><li><h3>Costo del cambio:</h3> <p>Todo costo de envío de ida y vuelta por motorizado (o por courier en provincias) para gestionar el cambio de talla es asumido por la clienta.</p></li><li><h3>Devoluciones y reembolsos:</h3> <p>Al tratarse de prendas de stock limitado o confeccionadas a pedido, no se realizan devoluciones ni reembolsos de dinero por cambio de opinión una vez confirmado el pago. Si una prenda llegara con alguna falla de confección evidente o un error de envío atribuible a CASA AJENA, coordinaremos la revisión y solución correspondiente <strong>sin costo de envío adicional</strong>.</p></li></ul></section>
+      <section class="tsec rv" id="t7" data-tono="vino"><h2>7. Sorteos, promociones y tarjetas de regalo</h2>
+      <ul><li><p>Las tarjetas de regalo y premios obtenidos en sorteos o dinámicas de CASA AJENA <strong>no son canjeables por dinero en efectivo</strong>, ni total ni parcialmente.</p></li><li><p>En el caso de premios de sorteos, <strong>los costos de envío no están incluidos</strong> y corren por cuenta de la ganadora (salvo que las bases publicadas de un sorteo indiquen expresamente lo contrario).</p></li><li><p>Cualquier prenda o compra adicional fuera del premio obtenido tendrá su precio regular correspondiente y generará un costo extra de envío al momento de coordinar el despacho.</p></li></ul></section>
+      <section class="tsec rv" id="t8" data-tono="crema"><h2>8. Apariencia de las prendas y uso de contenido</h2>
+      <ul><li><p>Los tonos y colores de las telas <strong>pueden variar ligeramente</strong> entre las fotografías y la prenda física debido a la iluminación y la calibración de cada pantalla.</p></li><li><p>Las fotografías, diseños, bocetos, gráficos y textos de fhernandacabrera.com y de las redes sociales de CASA AJENA <strong>son propiedad de la marca</strong> y no pueden reproducirse ni utilizarse con fines comerciales sin autorización previa.</p></li></ul></section>
+      <section class="tsec rv" id="t9" data-tono="crema"><h2>9. Actualizaciones y contacto</h2>
+      <ul><li><p>FHERNANDA CABRERA puede actualizar estos Términos y Condiciones para futuros lanzamientos o colecciones; para cada compra aplican <strong>las condiciones vigentes en la fecha en que se realizó el pago</strong>.</p></li><li><p>Para dudas, seguimiento de envíos o solicitud de cambios de talla, puedes escribirnos por mensaje directo en nuestra <a href="https://www.instagram.com/fhernandacabrera/" target="_blank" rel="noopener">cuenta oficial de Instagram</a> o a través de <a href="#contacto">https://www.fhernandacabrera.com/</a>.</p></li></ul></section>
+    </div>
   </div>
-  <button class="tpill" id="tpill" aria-haspopup="dialog"><b>1</b><span></span></button>
 </section>
 </main>
 
-<dialog id="tsheet" aria-labelledby="tsh"><div class="bh"><h2 id="tsh">Secciones</h2><button class="ic" data-x aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><ul><li><button data-t="t1">1. Sobre la marca y la disponibilidad de prendas</button></li><li><button data-t="t2">2. Pagos y confirmación de pedidos</button></li><li><button data-t="t3">3. Tallas y guía de medidas</button></li><li><button data-t="t4">4. Plazos de despacho</button></li><li><button data-t="t5">5. Envíos y entregas</button></li><li><button data-t="t6">6. Cambios de talla y devoluciones</button></li><li><button data-t="t7">7. Sorteos, promociones y tarjetas de regalo</button></li><li><button data-t="t8">8. Apariencia de las prendas y uso de contenido</button></li><li><button data-t="t9">9. Actualizaciones y contacto</button></li></ul></dialog>
+<dialog id="tsheet" aria-labelledby="tsh"><div class="bh"><h2 id="tsh">Secciones</h2><button class="ic" data-x aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><ol><li><button data-t="t1">1. Sobre la marca y la disponibilidad de prendas</button></li><li><button data-t="t2">2. Pagos y confirmación de pedidos</button></li><li><button data-t="t3">3. Tallas y guía de medidas</button></li><li><button data-t="t4">4. Plazos de despacho</button></li><li><button data-t="t5">5. Envíos y entregas</button></li><li><button data-t="t6">6. Cambios de talla y devoluciones</button></li><li><button data-t="t7">7. Sorteos, promociones y tarjetas de regalo</button></li><li><button data-t="t8">8. Apariencia de las prendas y uso de contenido</button></li><li><button data-t="t9">9. Actualizaciones y contacto</button></li></ol></dialog>
 
 <!-- PÍDELA -->
 <section class="cta" id="cta"><div class="wrap">
@@ -945,16 +888,13 @@ function prenda(id){
 }
 
 /* ---------- Términos ---------- */
-{const im=[...document.querySelectorAll('.tpin .in img')],egg=$('.tpin .egg'),bs=$$('.banda'),pill=$('#tpill'),sh=$('#tsheet');let cur=-1;
- const act=i=>{if(i===cur)return;im.forEach((n,j)=>{n.classList.toggle('prev',j===cur);n.classList.toggle('on',j===i)});cur=i;const b=bs[i];
-  egg.style.background=`var(--${b.dataset.c})`;egg.style.setProperty('--r',i%2?'3deg':'-3deg');
-  $$('#riel button,#tsheet li button').forEach(x=>x.dataset.t===b.id?x.setAttribute('aria-current','true'):x.removeAttribute('aria-current'));
-  pill.firstChild.textContent=i+1;pill.lastChild.textContent=b.querySelector('h2').textContent.replace(/^\d\. /,'')};
- act(0);const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)act(bs.indexOf(e.target))}),{rootMargin:'-50% 0px -50% 0px'});bs.forEach(b=>o.observe(b));
- new IntersectionObserver(([e])=>pill.classList.toggle('show',e.isIntersecting),{rootMargin:'-60% 0px -30% 0px'}).observe($('#tpiso'));
+{const ss=$$('.tsec'),bar=$('#tbar'),sh=$('#tsheet');let cur;
+ const act=s=>{if(s===cur)return;cur=s;document.documentElement.dataset.tono=s.dataset.tono;bar.firstElementChild.textContent=s.firstElementChild.textContent;
+  $$('.tnav button,#tsheet li button').forEach(x=>x.dataset.t===s.id?x.setAttribute('aria-current','true'):x.removeAttribute('aria-current'))};
+ act(ss[0]);const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)act(e.target)}),{rootMargin:'-27% 0px -73% 0px'});ss.forEach(s=>o.observe(s));
  const ir=id=>{const s=$('#'+id);s.scrollIntoView({behavior:calm.matches?'auto':'smooth'});s.tabIndex=-1;s.style.outline='none';s.focus({preventScroll:true})};
- $('#v-terminos').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b)ir(b.dataset.t)});
- pill.onclick=()=>sh.showModal();
+ $('.tnav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)ir(b.dataset.t)});
+ bar.onclick=()=>sh.showModal();
  sh.addEventListener('click',e=>{const b=e.target.closest('button');if(e.target===sh||b)sh.close();if(b?.dataset.t)ir(b.dataset.t)})}
 
 /* ---------- Movimiento ligado al scroll ---------- */
@@ -1003,7 +943,7 @@ function route(){
  const h=location.hash.slice(1)||'home',go=()=>pinta2(h);
  if($('#lb').open)$('#lb').close();if($('#bag').open)$('#bag').close();if($('#tsheet').open)$('#tsheet').close();
  if(first||calm.matches||!document.startViewTransition){first=false;go();return}
- const f=from;from=null;root.dataset.vt=f?'pieza':'ovalo';root.style.setProperty('--vx',at[0]*100+'%');root.style.setProperty('--vy',at[1]*100+'%');
+ const f=from;from=null;root.dataset.vt=f?'pieza':h==='terminos'?'suave':'ovalo';root.style.setProperty('--vx',at[0]*100+'%');root.style.setProperty('--vy',at[1]*100+'%');
  if(f)f.style.viewTransitionName='pieza';
  const t=document.startViewTransition(()=>{if(f)f.style.viewTransitionName='';go();if(f)$('#gal').style.viewTransitionName='pieza'});
  t.ready.catch(()=>{});t.finished.finally(()=>{const g=$('#gal');if(g)g.style.viewTransitionName='';at=[.5,.6]});
